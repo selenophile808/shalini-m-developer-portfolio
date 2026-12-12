@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- TEMPLATE: replace YOUR-SITE.netlify.app with your real deployed URL before uploading. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR-SITE.netlify.app/</loc>
+    <loc>https://selenophile808.github.io/shalini-m-developer-portfolio/</loc>
   </url>
 </urlset>
