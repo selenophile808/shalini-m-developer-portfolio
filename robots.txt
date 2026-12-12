@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After deploying, add this line with your real Netlify URL:
+# Sitemap: https://YOUR-SITE.netlify.app/sitemap.xml
